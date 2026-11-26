@@ -1,0 +1,19 @@
+html {
+    background-color: burlywood; 
+}
+
+.bandeau {
+    position: static;
+    width: 400px;
+    height: 100vh;
+    padding: 0px;
+    background-color: rgb(74, 71, 52);
+}
+
+.addmusic {
+    position: fixed;
+    bottom: 10 px;
+    left: 10 px;
+    background-color: rgb(48, 46, 33);
+    
+}
